@@ -1,0 +1,37 @@
+{
+  "eos_id": "eos19dk",
+  "slug": "molcompass",
+  "task": "Representation",
+  "subtask": "Projection",
+  "status": "pointers_only",
+  "caveat": "The map comes from 1,564,049 standardised ChEMBL 23 structures; about 90% of them trained it and the rest tested it. The list and the split were not published, so the link goes to ChEMBL 23 itself.",
+  "licence_note": "ChEMBL is CC BY-SA 3.0.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "chembl-23",
+      "status": "pointer",
+      "dataset_role": "reference-set",
+      "dataset": "ChEMBL 23, structures standardised with molvs by the MolCompass authors",
+      "n_compounds": 1564049,
+      "label_type": "none",
+      "reason_code": "not_released",
+      "reason": "The authors' standardised list was not published, so the link goes to ChEMBL 23.",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_23/",
+      "data_license": "CC-BY-SA-3.0",
+      "data_license_source": "https://chembl.gitbook.io/chembl-interface-documentation/about",
+      "data_license_basis": "database-terms",
+      "evidence": "Paper (PMC11318166): 'The model was trained using molecular structures from ChEMBL v.23. The dataset contained 1,564,049 molecular structures.' The shipped ecfp_3_2048_2d.pkl is identical to the authors' file (sha256 cfd7e365). The method paper (Karlov et al. 2019, PMC9060647) gives the filter and the split.",
+      "confidence": "high",
+      "note": "ChEMBL 23 has 1,735,442 compounds; only SMILES of 10 to 150 characters were used."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
